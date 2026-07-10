@@ -1,0 +1,6 @@
+    pandas
+    numpy
+    scipy
+    PILLOW
+    matplotlib
+    opencv-python

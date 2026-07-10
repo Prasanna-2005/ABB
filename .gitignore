@@ -1,0 +1,27 @@
+# --- Build / cache artifacts (regenerated on build) ---
+DEFECT_IDENTIFICATION/MOB_APP/build/
+DEFECT_IDENTIFICATION/MOB_APP/.dart_tool/
+DEFECT_IDENTIFICATION/MOB_APP/android/.gradle/
+DEFECT_IDENTIFICATION/MOB_APP/android/app/build/
+*.cache.dill.track.dill
+*.dill
+
+# --- Large archives & media (store elsewhere, e.g. Git LFS / drive) ---
+**/*.zip
+**/*.mp4
+DEFECT_IDENTIFICATION/MODELS.zip
+PPTS.zip
+DEFECT_IDENTIFICATION/ABB.mp4
+
+# --- Large generated data / image files ---
+CURVED_TRAJ/CODE/*.npy
+CURVED_TRAJ/CODE/*.bmp
+CURVED_TRAJ/CODE/*.png
+DEFECT_IDENTIFICATION/PY/nozzles/*.bmp
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
